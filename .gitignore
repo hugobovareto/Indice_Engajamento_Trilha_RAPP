@@ -1,0 +1,14 @@
+# Ambiente virtual
+venv/
+env/
+__pycache__/
+
+# Dados
+*.csv
+*.xlsx
+*.xls
+*.xlsb
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
